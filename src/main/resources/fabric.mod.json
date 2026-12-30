@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "railmaker",
+  "version": "0.1.0",
+  "name": "RailMaker",
+  "description": "Click points, preview the line, build a working railway.",
+  "environment": "*",
+  "entrypoints": { "main": ["railmaker.RailMaker"] },
+  "depends": { "fabricloader": ">=0.20.0", "minecraft": "~26.4", "java": ">=25", "fabric-api": "*" }
+}
